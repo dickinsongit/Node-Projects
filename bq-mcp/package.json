@@ -1,0 +1,31 @@
+{
+  "name": "bq-mcp-server",
+  "version": "1.0.0",
+  "description": "BigQuery MCP (Model Context Protocol) Server for database interactions",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "bq-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "start": "node build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "dependencies": {
+    "@google-cloud/bigquery": "^7.7.0",
+    "@modelcontextprotocol/sdk": "^1.3.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

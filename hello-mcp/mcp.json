@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hello-mcp": {
+      "command": "node",
+      "args": ["/Users/dickinson/Workspace/NodeJS/hello-mcp/server.js"]
+    }
+  }
+}

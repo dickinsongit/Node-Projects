@@ -1,0 +1,19 @@
+{
+  "name": "node-projects",
+  "version": "1.0.0",
+  "description": "Node.js workspace containing multiple MCP servers",
+  "private": true,
+  "workspaces": [
+    "bq-mcp",
+    "hello-mcp"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "build": "npm run build --workspace=bq-mcp",
+    "dev": "npm run dev --workspaces",
+    "start": "npm run start --workspaces"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
